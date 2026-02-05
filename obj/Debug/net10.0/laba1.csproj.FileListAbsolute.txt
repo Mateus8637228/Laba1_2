@@ -1,0 +1,14 @@
+C:\Users\lav70\source\repos\laba1\laba1\bin\Debug\net10.0\laba1.exe
+C:\Users\lav70\source\repos\laba1\laba1\bin\Debug\net10.0\laba1.deps.json
+C:\Users\lav70\source\repos\laba1\laba1\bin\Debug\net10.0\laba1.runtimeconfig.json
+C:\Users\lav70\source\repos\laba1\laba1\bin\Debug\net10.0\laba1.dll
+C:\Users\lav70\source\repos\laba1\laba1\bin\Debug\net10.0\laba1.pdb
+C:\Users\lav70\source\repos\laba1\laba1\obj\Debug\net10.0\laba1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lav70\source\repos\laba1\laba1\obj\Debug\net10.0\laba1.AssemblyInfoInputs.cache
+C:\Users\lav70\source\repos\laba1\laba1\obj\Debug\net10.0\laba1.AssemblyInfo.cs
+C:\Users\lav70\source\repos\laba1\laba1\obj\Debug\net10.0\laba1.csproj.CoreCompileInputs.cache
+C:\Users\lav70\source\repos\laba1\laba1\obj\Debug\net10.0\laba1.dll
+C:\Users\lav70\source\repos\laba1\laba1\obj\Debug\net10.0\refint\laba1.dll
+C:\Users\lav70\source\repos\laba1\laba1\obj\Debug\net10.0\laba1.pdb
+C:\Users\lav70\source\repos\laba1\laba1\obj\Debug\net10.0\laba1.genruntimeconfig.cache
+C:\Users\lav70\source\repos\laba1\laba1\obj\Debug\net10.0\ref\laba1.dll
